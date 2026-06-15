@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Maternity Exam 1 Quiz</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" aria-label="Quiz navigation">
+      <div class="brand">
+        <div class="mark" aria-hidden="true">
+          <span></span><span></span><span></span>
+        </div>
+        <div>
+          <h1>Maternity Exam 1</h1>
+          <p>Test-bank practice</p>
+        </div>
+      </div>
+
+      <div class="score-panel">
+        <div>
+          <span class="label">Score</span>
+          <strong id="scoreText">0 / 0</strong>
+        </div>
+        <div>
+          <span class="label">Answered</span>
+          <strong id="answeredText">0%</strong>
+        </div>
+      </div>
+
+      <label class="control-label" for="topicFilter">Topic</label>
+      <select id="topicFilter"></select>
+
+      <div class="mode-row" role="group" aria-label="Quiz mode">
+        <button id="allMode" class="mode active" type="button">All</button>
+        <button id="missedMode" class="mode" type="button">Missed</button>
+      </div>
+
+      <div class="chapter-grid" id="chapterGrid" aria-label="Chapter filter"></div>
+
+      <div class="sidebar-actions">
+        <button id="resetBtn" class="ghost" type="button">Reset</button>
+        <button id="shuffleBtn" class="ghost" type="button">Shuffle</button>
+      </div>
+    </aside>
+
+    <main class="main-panel">
+      <section class="topbar" aria-label="Current progress">
+        <div>
+          <span id="topicText" class="eyebrow"></span>
+          <h2 id="questionTitle"></h2>
+        </div>
+        <div class="progress-wrap" aria-label="Progress">
+          <div class="progress-track"><div id="progressBar"></div></div>
+          <span id="positionText"></span>
+        </div>
+      </section>
+
+      <section class="question-card" aria-live="polite">
+        <p id="promptText" class="prompt"></p>
+        <div id="choices" class="choices"></div>
+
+        <div class="question-actions">
+          <button id="prevBtn" class="secondary" type="button">Previous</button>
+          <button id="checkBtn" class="primary" type="button">Check answer</button>
+          <button id="nextBtn" class="secondary" type="button">Next</button>
+        </div>
+
+        <section id="feedback" class="feedback hidden" aria-live="polite">
+          <div class="feedback-head">
+            <strong id="feedbackTitle"></strong>
+            <span id="correctAnswer"></span>
+          </div>
+          <p id="rationaleText"></p>
+        </section>
+      </section>
+    </main>
+  </div>
+
+  <script src="questions.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
